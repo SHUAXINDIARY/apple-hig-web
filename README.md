@@ -15,6 +15,20 @@
 | [references/technologies.md](references/technologies.md) | Apple Pay、Sign in with Apple、Wallet 等服务及其在 Web 上的适用范围。 |
 | [references/verification.md](references/verification.md) | 响应式、无障碍、交互、降级和异常恢复验收清单。 |
 | [references/source-index.md](references/source-index.md) | Apple HIG 官方栏目、主题链接与对应 Web 规则。 |
+| [demo/](demo/) | 两个可离线打开的照片管理原型，以及对比报告和截图。 |
+
+## 照片管理 Demo 对比
+
+两版使用同一组 12 张样图，共用本地目录读取、星标收藏、分类和预览逻辑，均支持三档宫格与全屏预览。下载或克隆仓库后，在浏览器打开对应的 HTML 即可体验。
+
+| 版本 | 布局与操作体验 |
+| --- | --- |
+| [Skill 版 · 原片](demo/hig.html) | 按 `$apple-hig-web` 设计。桌面并排展示分类侧栏、照片宫格和详情，连续分类时无需反复开关弹窗。1440 px 宽度下标准宫格为 3 列，支持跟随系统明暗主题。 |
+| [直出版 · 相集](demo/direct.html) | 顶部集中放置筛选，分类通过卡片弹窗完成。相同宽度下标准宫格为 4 列，浏览时每行多显示一张照片。窄屏上「已收藏」和「待分类」仍直接可见。 |
+
+两版均在桌面 Chrome 验证了含子目录的导入、分类与收藏、方向键换图、全屏切换以及关闭预览后的焦点恢复。320 px 和 390 px 模拟视口下，三档宫格均无页面横向溢出。Safari、移动真机和屏幕阅读器待验证。 [完整对比报告](demo/comparison.md)
+
+桌面截图：[Skill 版](demo/screenshots/hig-desktop.jpg) · [直出版](demo/screenshots/direct-desktop.jpg)。窄屏截图：[Skill 版](demo/screenshots/hig-mobile.jpg) · [直出版](demo/screenshots/direct-mobile.jpg)。
 
 ## 适用场景
 
